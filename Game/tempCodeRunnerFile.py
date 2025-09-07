@@ -1,0 +1,1 @@
+game_active = collisions(player_rect,obstacle_rect_list)
